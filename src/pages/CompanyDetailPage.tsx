@@ -100,7 +100,7 @@ export function CompanyDetailPage() {
             <dt className="text-xs text-slate-400 uppercase tracking-wider">
               {identifierLabel}
             </dt>
-            <dd className="mt-1 font-mono font-semibold text-slate-900">
+                <dd className="mt-1 font-mono font-semibold text-slate-900 break-all">
               {company.cin}
             </dd>
           </div>
@@ -164,7 +164,7 @@ export function CompanyDetailPage() {
                 key={director.din}
                 type="button"
                 onClick={() => handleDirectorClick(director.din)}
-                className={`text-left p-4 rounded-xl border transition-colors cursor-pointer ${
+                className={`min-h-[44px] text-left p-4 rounded-xl border transition-colors cursor-pointer ${
                   isSelected
                     ? 'border-purple-600 bg-purple-50/70'
                     : 'border-slate-200 hover:border-purple-300 bg-white'

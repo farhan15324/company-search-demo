@@ -19,6 +19,8 @@ interface SearchBoxProps {
   onSearchTypeChange: (next: SearchType) => void
   onSubmitSearch: (query: string, type: SearchType) => void
   autoFocus?: boolean
+  dropdownInline?: boolean
+  onNavigate?: () => void
 }
 
 const MAX_DROPDOWN_ITEMS = 5
@@ -31,6 +33,8 @@ export function SearchBox({
   onSearchTypeChange,
   onSubmitSearch,
   autoFocus = false,
+  dropdownInline = false,
+  onNavigate,
 }: SearchBoxProps) {
   const navigate = useNavigate()
   const containerRef = useRef<HTMLDivElement>(null)
@@ -123,12 +127,14 @@ export function SearchBox({
     if (normalized.length < 2) return
     setIsOpen(false)
     setActiveIndex(-1)
+    onNavigate?.()
     onSubmitSearch(normalized, searchType)
   }
 
   function openCompany(id: string) {
     setIsOpen(false)
     setActiveIndex(-1)
+    onNavigate?.()
     onSubmitSearch(normalized, searchType)
     navigate(`/company/${id}`)
   }
@@ -136,6 +142,7 @@ export function SearchBox({
   function openDirectorResult(res: DirectorSearchResult) {
     setIsOpen(false)
     setActiveIndex(-1)
+    onNavigate?.()
     const targetCompany = res.companies[0]
     if (targetCompany) {
       navigate(
@@ -331,7 +338,11 @@ export function SearchBox({
         <div
           id={listboxId}
           role="listbox"
-          className="absolute left-0 right-0 mt-2 rounded-xl border border-purple-100 bg-white shadow-xl z-50 overflow-hidden"
+          className={
+            dropdownInline
+              ? 'mt-3 rounded-xl border border-purple-100 bg-white shadow-sm overflow-hidden'
+              : 'absolute left-0 right-0 mt-2 rounded-xl border border-purple-100 bg-white shadow-xl z-50 overflow-hidden'
+          }
         >
           {isLoading ? (
             <div className="flex items-center gap-3 px-4 py-5 text-sm text-slate-600">
