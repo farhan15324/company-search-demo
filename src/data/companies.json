@@ -1,0 +1,2667 @@
+[
+  {
+    "id": "ent-001",
+    "name": "Reliance Industries Limited",
+    "cin": "L17519MH1973PLC017919",
+    "pan": "DLTCR1120S",
+    "gstin": "27DLTCR1120S1ZA",
+    "directors": [
+      {
+        "name": "Mukesh Ambani",
+        "din": "00001695",
+        "status": "Approved"
+      },
+      {
+        "name": "Nita Ambani",
+        "din": "03115198",
+        "status": "Approved"
+      },
+      {
+        "name": "Isha Ambani",
+        "din": "06984175",
+        "status": "Approved"
+      },
+      {
+        "name": "Akash Ambani",
+        "din": "06984194",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "1973-06-08",
+    "paidUpCapital": 67650000000
+  },
+  {
+    "id": "ent-002",
+    "name": "ANI Technologies Private Limited",
+    "cin": "U17938KA2010PTC025838",
+    "pan": "GSECA1193X",
+    "gstin": "29GSECA1193X1ZH",
+    "directors": [
+      {
+        "name": "Bhavish Aggarwal",
+        "din": "03287473",
+        "status": "Approved"
+      },
+      {
+        "name": "Ankit Bhati",
+        "din": "03287491",
+        "status": "Approved"
+      },
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2010-11-15",
+    "paidUpCapital": 4250000000
+  },
+  {
+    "id": "ent-003",
+    "name": "Ola Electric Mobility Limited",
+    "cin": "L18357KA2017PLC033757",
+    "pan": "JZPCO1266C",
+    "gstin": "29JZPCO1266C1ZO",
+    "directors": [
+      {
+        "name": "Bhavish Aggarwal",
+        "din": "03287473",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2017-04-22",
+    "paidUpCapital": 38500000000
+  },
+  {
+    "id": "ent-004",
+    "name": "Reliance Retail Ventures Limited",
+    "cin": "L18776MH2006PLC041676",
+    "pan": "MGACR1339H",
+    "gstin": "27MGACR1339H1ZV",
+    "directors": [
+      {
+        "name": "Mukesh Ambani",
+        "din": "00001695",
+        "status": "Approved"
+      },
+      {
+        "name": "Isha Ambani",
+        "din": "06984175",
+        "status": "Approved"
+      },
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2006-09-01",
+    "paidUpCapital": 34200000000
+  },
+  {
+    "id": "ent-005",
+    "name": "Reliance Jio Infocomm Limited",
+    "cin": "L19195GJ2007PLC049595",
+    "pan": "PNLCR1412M",
+    "gstin": "24PNLCR1412M1Z2",
+    "directors": [
+      {
+        "name": "Mukesh Ambani",
+        "din": "00001695",
+        "status": "Approved"
+      },
+      {
+        "name": "Akash Ambani",
+        "din": "06984194",
+        "status": "Approved"
+      },
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Gujarat",
+    "incorporationDate": "2007-02-08",
+    "paidUpCapital": 45000000000
+  },
+  {
+    "id": "ent-006",
+    "name": "Reliance New Energy Solar Limited",
+    "cin": "L19614GJ2021PLC057514",
+    "pan": "SUWCR1485R",
+    "gstin": "24SUWCR1485R1Z9",
+    "directors": [
+      {
+        "name": "Nita Ambani",
+        "din": "03115198",
+        "status": "Approved"
+      },
+      {
+        "name": "Akash Ambani",
+        "din": "06984194",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Gujarat",
+    "incorporationDate": "2021-07-15",
+    "paidUpCapital": 12000000000
+  },
+  {
+    "id": "ent-007",
+    "name": "Reliance Power Transmission Limited",
+    "cin": "L20033MH2008PLC065433",
+    "pan": "VBHCR1558W",
+    "gstin": "27VBHCR1558W1ZG",
+    "directors": [
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2008-12-22",
+    "paidUpCapital": 8900000000
+  },
+  {
+    "id": "ent-008",
+    "name": "Reliant Finserve Private Limited",
+    "cin": "U20452DL2016PTC073352",
+    "pan": "YISCR1631B",
+    "gstin": "07YISCR1631B1ZN",
+    "directors": [
+      {
+        "name": "Priya Nair",
+        "din": "07341920",
+        "status": "Approved"
+      },
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      },
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Delhi",
+    "incorporationDate": "2016-05-01",
+    "paidUpCapital": 450000000
+  },
+  {
+    "id": "ent-009",
+    "name": "Reliant Mobility Services LLP",
+    "cin": "SWK-2233",
+    "pan": "BPDFR1704G",
+    "gstin": "29BPDFR1704G1ZU",
+    "directors": [
+      {
+        "name": "Bhavish Aggarwal",
+        "din": "03287473",
+        "status": "Approved"
+      },
+      {
+        "name": "Ankit Bhati",
+        "din": "03287491",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Karnataka",
+    "incorporationDate": "2019-10-08",
+    "paidUpCapital": 25000000
+  },
+  {
+    "id": "ent-010",
+    "name": "Reliant Logistics India Private Limited",
+    "cin": "U21290HR2015PTC089190",
+    "pan": "EWOCR1777L",
+    "gstin": "06EWOCR1777L1Z1",
+    "directors": [
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      },
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Haryana",
+    "incorporationDate": "2015-03-15",
+    "paidUpCapital": 180000000
+  },
+  {
+    "id": "ent-011",
+    "name": "Reliable Medtech Solutions Private Limited",
+    "cin": "U21709TS2018PTC097109",
+    "pan": "HDZCR1850Q",
+    "gstin": "36HDZCR1850Q1Z8",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Telangana",
+    "incorporationDate": "2018-08-22",
+    "paidUpCapital": 95000000
+  },
+  {
+    "id": "ent-012",
+    "name": "Reliable Agri Exports LLP",
+    "cin": "YLL-2644",
+    "pan": "KKKFR1923V",
+    "gstin": "24KKKFR1923V1ZF",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Gujarat",
+    "incorporationDate": "2020-01-01",
+    "paidUpCapital": 12000000
+  },
+  {
+    "id": "ent-013",
+    "name": "Reliable Precision Castings Private Limited",
+    "cin": "U22547TN2011PTC112947",
+    "pan": "NRVCR1996A",
+    "gstin": "33NRVCR1996A1ZM",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Gaurav Gupta",
+        "din": "07229900",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2011-06-08",
+    "paidUpCapital": 5000000
+  },
+  {
+    "id": "ent-014",
+    "name": "Relish Foods and Beverages Private Limited",
+    "cin": "U22966MH2019PTC120866",
+    "pan": "QYGCR2069F",
+    "gstin": "27QYGCR2069F1ZT",
+    "directors": [
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      },
+      {
+        "name": "Falguni Nayar",
+        "din": "00003633",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2019-11-15",
+    "paidUpCapital": 64000000
+  },
+  {
+    "id": "ent-015",
+    "name": "Relic Digital Systems One Person Company",
+    "cin": "U23385KA2022OPC128785",
+    "pan": "TFRCR2142K",
+    "gstin": "29TFRCR2142K1Z0",
+    "directors": [
+      {
+        "name": "Siddharth Joshi",
+        "din": "07654321",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "One Person Company",
+    "state": "Karnataka",
+    "incorporationDate": "2022-04-22",
+    "paidUpCapital": 1000000
+  },
+  {
+    "id": "ent-016",
+    "name": "Reliance Infrastructure Holdings Limited",
+    "cin": "L23804MH2004PLC136704",
+    "pan": "WMCCR2215P",
+    "gstin": "27WMCCR2215P1Z7",
+    "directors": [
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      },
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2004-09-01",
+    "paidUpCapital": 2630000000
+  },
+  {
+    "id": "ent-017",
+    "name": "Reliance Biofuels LLP",
+    "cin": "IKE-3329",
+    "pan": "ZTNFR2288U",
+    "gstin": "08ZTNFR2288U1ZE",
+    "directors": [
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Rajasthan",
+    "incorporationDate": "2021-02-08",
+    "paidUpCapital": 38000000
+  },
+  {
+    "id": "ent-018",
+    "name": "Reliant Cloud Networks Private Limited",
+    "cin": "U24642TS2020PTC152542",
+    "pan": "CAYCR2361Z",
+    "gstin": "36CAYCR2361Z1ZL",
+    "directors": [
+      {
+        "name": "Harshil Mathur",
+        "din": "06897123",
+        "status": "Approved"
+      },
+      {
+        "name": "Shashank Kumar",
+        "din": "06897145",
+        "status": "Approved"
+      },
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Telangana",
+    "incorporationDate": "2020-07-15",
+    "paidUpCapital": 120000000
+  },
+  {
+    "id": "ent-019",
+    "name": "Apex Reliant Freight Private Limited",
+    "cin": "U25061DL2014PTC160461",
+    "pan": "FHJCA2434E",
+    "gstin": "07FHJCA2434E1ZS",
+    "directors": [
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      },
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Ritesh Agarwal",
+        "din": "05192249",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Delhi",
+    "incorporationDate": "2014-12-22",
+    "paidUpCapital": 72000000
+  },
+  {
+    "id": "ent-020",
+    "name": "Bharat Reliable Pharma Limited",
+    "cin": "L25480GJ2009PLC168380",
+    "pan": "IOUCB2507J",
+    "gstin": "24IOUCB2507J1ZZ",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Falguni Nayar",
+        "din": "00003633",
+        "status": "Approved"
+      },
+      {
+        "name": "Ghazal Alagh",
+        "din": "07608292",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Gujarat",
+    "incorporationDate": "2009-05-01",
+    "paidUpCapital": 1450000000
+  },
+  {
+    "id": "ent-021",
+    "name": "Deccan Relish Hospitality LLP",
+    "cin": "QEO-3877",
+    "pan": "LVFFD2580O",
+    "gstin": "36LVFFD2580O1Z6",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Telangana",
+    "incorporationDate": "2018-10-08",
+    "paidUpCapital": 15000000
+  },
+  {
+    "id": "ent-022",
+    "name": "Eastern Relic Crafts Private Limited",
+    "cin": "U26318WB2012PTC184218",
+    "pan": "OCQCE2653T",
+    "gstin": "19OCQCE2653T1ZD",
+    "directors": [
+      {
+        "name": "Ananya Chatterjee",
+        "din": "08123456",
+        "status": "Approved"
+      },
+      {
+        "name": "Sanjay Bansal",
+        "din": "03445566",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "West Bengal",
+    "incorporationDate": "2012-03-15",
+    "paidUpCapital": 2500000
+  },
+  {
+    "id": "ent-023",
+    "name": "Global Reliant Capital Advisors Private Limited",
+    "cin": "U26737MH2017PTC192137",
+    "pan": "RJBCG2726Y",
+    "gstin": "27RJBCG2726Y1ZK",
+    "directors": [
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      },
+      {
+        "name": "Nikhil Kamath",
+        "din": "06477228",
+        "status": "Approved"
+      },
+      {
+        "name": "Nithin Kamath",
+        "din": "01573026",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2017-08-22",
+    "paidUpCapital": 310000000
+  },
+  {
+    "id": "ent-024",
+    "name": "Metro Reliable Builders LLP",
+    "cin": "WTP-4288",
+    "pan": "UQMFM2799D",
+    "gstin": "06UQMFM2799D1ZR",
+    "directors": [
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Pradeep Tiwari",
+        "din": "04556677",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "LLP",
+    "state": "Haryana",
+    "incorporationDate": "2016-01-01",
+    "paidUpCapital": 8000000
+  },
+  {
+    "id": "ent-025",
+    "name": "Northern Reliant Energy Private Limited",
+    "cin": "U27575UP2015PTC207975",
+    "pan": "XXXCN2872I",
+    "gstin": "09XXXCN2872I1ZY",
+    "directors": [
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Peyush Bansal",
+        "din": "01884276",
+        "status": "Approved"
+      },
+      {
+        "name": "Tarun Mehta",
+        "din": "06392463",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Uttar Pradesh",
+    "incorporationDate": "2015-06-08",
+    "paidUpCapital": 220000000
+  },
+  {
+    "id": "ent-026",
+    "name": "Southern Reliable Textiles Limited",
+    "cin": "L27994TN2005PLC215894",
+    "pan": "AEICS2945N",
+    "gstin": "33AEICS2945N1Z5",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2005-11-15",
+    "paidUpCapital": 890000000
+  },
+  {
+    "id": "ent-027",
+    "name": "Vanguard Reliance Partners LLP",
+    "cin": "CIQ-4699",
+    "pan": "DLTFV3018S",
+    "gstin": "27DLTFV3018S1ZC",
+    "directors": [
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Maharashtra",
+    "incorporationDate": "2021-04-22",
+    "paidUpCapital": 45000000
+  },
+  {
+    "id": "ent-028",
+    "name": "Zenith Reliant Automation Private Limited",
+    "cin": "U28832KA2023PTC231732",
+    "pan": "GSECZ3091X",
+    "gstin": "29GSECZ3091X1ZJ",
+    "directors": [
+      {
+        "name": "Tarun Mehta",
+        "din": "06392463",
+        "status": "Approved"
+      },
+      {
+        "name": "Swapnil Jain",
+        "din": "06392490",
+        "status": "Approved"
+      },
+      {
+        "name": "Priya Nair",
+        "din": "07341920",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2023-09-01",
+    "paidUpCapital": 55000000
+  },
+  {
+    "id": "ent-029",
+    "name": "Aurelia Tech Solutions Private Limited",
+    "cin": "U29251KA2019PTC239651",
+    "pan": "JZPCA3164C",
+    "gstin": "29JZPCA3164C1ZQ",
+    "directors": [
+      {
+        "name": "Priya Nair",
+        "din": "07341920",
+        "status": "Approved"
+      },
+      {
+        "name": "Harshil Mathur",
+        "din": "06897123",
+        "status": "Approved"
+      },
+      {
+        "name": "Shashank Kumar",
+        "din": "06897145",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2019-02-08",
+    "paidUpCapital": 85000000
+  },
+  {
+    "id": "ent-030",
+    "name": "Aurelia Consumer Brands LLP",
+    "cin": "IXR-5110",
+    "pan": "MGAFA3237H",
+    "gstin": "07MGAFA3237H1ZX",
+    "directors": [
+      {
+        "name": "Vineeta Singh",
+        "din": "07112233",
+        "status": "Approved"
+      },
+      {
+        "name": "Ghazal Alagh",
+        "din": "07608292",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Delhi",
+    "incorporationDate": "2020-07-15",
+    "paidUpCapital": 30000000
+  },
+  {
+    "id": "ent-031",
+    "name": "Sterling Aerospace Systems Limited",
+    "cin": "L30089KA2011PLC255489",
+    "pan": "PNLCS3310M",
+    "gstin": "29PNLCS3310M1Z4",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Swapnil Jain",
+        "din": "06392490",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2011-12-22",
+    "paidUpCapital": 1950000000
+  },
+  {
+    "id": "ent-032",
+    "name": "Sterling Maritime Logistics Private Limited",
+    "cin": "U30508MH2013PTC263408",
+    "pan": "SUWCS3383R",
+    "gstin": "27SUWCS3383R1ZB",
+    "directors": [
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2013-05-01",
+    "paidUpCapital": 410000000
+  },
+  {
+    "id": "ent-033",
+    "name": "Karelia Wellness Organics Private Limited",
+    "cin": "U30927RJ2021PTC271327",
+    "pan": "VBHCK3456W",
+    "gstin": "08VBHCK3456W1ZI",
+    "directors": [
+      {
+        "name": "Ghazal Alagh",
+        "din": "07608292",
+        "status": "Approved"
+      },
+      {
+        "name": "Varun Alagh",
+        "din": "07597289",
+        "status": "Approved"
+      },
+      {
+        "name": "Manish Taneja",
+        "din": "06884411",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Rajasthan",
+    "incorporationDate": "2021-10-08",
+    "paidUpCapital": 24000000
+  },
+  {
+    "id": "ent-034",
+    "name": "Coraline Marine Exports LLP",
+    "cin": "QRB-5658",
+    "pan": "YISFC3529B",
+    "gstin": "33YISFC3529B1ZP",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Aloknath Mishra",
+        "din": "05667788",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "LLP",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2017-03-15",
+    "paidUpCapital": 4000000
+  },
+  {
+    "id": "ent-035",
+    "name": "Morelia Agro Farms Private Limited",
+    "cin": "U31765UP2016PTC287165",
+    "pan": "BPDCM3602G",
+    "gstin": "09BPDCM3602G1ZW",
+    "directors": [
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Uttar Pradesh",
+    "incorporationDate": "2016-08-22",
+    "paidUpCapital": 32000000
+  },
+  {
+    "id": "ent-036",
+    "name": "Aurelia Health Diagnostics One Person Company",
+    "cin": "U32184WB2022OPC295084",
+    "pan": "EWOCA3675L",
+    "gstin": "19EWOCA3675L1Z3",
+    "directors": [
+      {
+        "name": "Ananya Chatterjee",
+        "din": "08123456",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "One Person Company",
+    "state": "West Bengal",
+    "incorporationDate": "2022-01-01",
+    "paidUpCapital": 1500000
+  },
+  {
+    "id": "ent-037",
+    "name": "Sterling FinTech Ventures Private Limited",
+    "cin": "U32603HR2018PTC303003",
+    "pan": "HDZCS3748Q",
+    "gstin": "06HDZCS3748Q1ZA",
+    "directors": [
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Nikhil Kamath",
+        "din": "06477228",
+        "status": "Approved"
+      },
+      {
+        "name": "Nithin Kamath",
+        "din": "01573026",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Haryana",
+    "incorporationDate": "2018-06-08",
+    "paidUpCapital": 275000000
+  },
+  {
+    "id": "ent-038",
+    "name": "Zerodha Broking Limited",
+    "cin": "L33022KA2010PLC310922",
+    "pan": "KKKCZ3821V",
+    "gstin": "29KKKCZ3821V1ZH",
+    "directors": [
+      {
+        "name": "Nikhil Kamath",
+        "din": "06477228",
+        "status": "Approved"
+      },
+      {
+        "name": "Nithin Kamath",
+        "din": "01573026",
+        "status": "Approved"
+      },
+      {
+        "name": "Priya Nair",
+        "din": "07341920",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2010-11-15",
+    "paidUpCapital": 1200000000
+  },
+  {
+    "id": "ent-039",
+    "name": "Razorpay Software Private Limited",
+    "cin": "U33441KA2014PTC318841",
+    "pan": "NRVCR3894A",
+    "gstin": "29NRVCR3894A1ZO",
+    "directors": [
+      {
+        "name": "Harshil Mathur",
+        "din": "06897123",
+        "status": "Approved"
+      },
+      {
+        "name": "Shashank Kumar",
+        "din": "06897145",
+        "status": "Approved"
+      },
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2014-04-22",
+    "paidUpCapital": 980000000
+  },
+  {
+    "id": "ent-040",
+    "name": "Lenskart Solutions Private Limited",
+    "cin": "U33860DL2008PTC326760",
+    "pan": "QYGCL3967F",
+    "gstin": "07QYGCL3967F1ZV",
+    "directors": [
+      {
+        "name": "Peyush Bansal",
+        "din": "01884276",
+        "status": "Approved"
+      },
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      },
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Delhi",
+    "incorporationDate": "2008-09-01",
+    "paidUpCapital": 2150000000
+  },
+  {
+    "id": "ent-041",
+    "name": "Nykaa E-Retail Limited",
+    "cin": "L34279MH2012PLC334679",
+    "pan": "TFRCN4040K",
+    "gstin": "27TFRCN4040K1Z2",
+    "directors": [
+      {
+        "name": "Falguni Nayar",
+        "din": "00003633",
+        "status": "Approved"
+      },
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2012-02-08",
+    "paidUpCapital": 3100000000
+  },
+  {
+    "id": "ent-042",
+    "name": "Oravel Stays Limited",
+    "cin": "L34698HR2012PLC342598",
+    "pan": "WMCCO4113P",
+    "gstin": "06WMCCO4113P1Z9",
+    "directors": [
+      {
+        "name": "Ritesh Agarwal",
+        "din": "05192249",
+        "status": "Approved"
+      },
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Haryana",
+    "incorporationDate": "2012-07-15",
+    "paidUpCapital": 4500000000
+  },
+  {
+    "id": "ent-043",
+    "name": "Ather Energy Private Limited",
+    "cin": "U35117KA2013PTC350517",
+    "pan": "ZTNCA4186U",
+    "gstin": "29ZTNCA4186U1ZG",
+    "directors": [
+      {
+        "name": "Tarun Mehta",
+        "din": "06392463",
+        "status": "Approved"
+      },
+      {
+        "name": "Swapnil Jain",
+        "din": "06392490",
+        "status": "Approved"
+      },
+      {
+        "name": "Ankit Bhati",
+        "din": "03287491",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2013-12-22",
+    "paidUpCapital": 2700000000
+  },
+  {
+    "id": "ent-044",
+    "name": "Honasa Consumer Limited",
+    "cin": "L35536HR2016PLC358436",
+    "pan": "CAYCH4259Z",
+    "gstin": "06CAYCH4259Z1ZN",
+    "directors": [
+      {
+        "name": "Ghazal Alagh",
+        "din": "07608292",
+        "status": "Approved"
+      },
+      {
+        "name": "Varun Alagh",
+        "din": "07597289",
+        "status": "Approved"
+      },
+      {
+        "name": "Manish Taneja",
+        "din": "06884411",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Haryana",
+    "incorporationDate": "2016-05-01",
+    "paidUpCapital": 3200000000
+  },
+  {
+    "id": "ent-045",
+    "name": "Sugar Cosmetics Private Limited",
+    "cin": "U35955MH2015PTC366355",
+    "pan": "FHJCS4332E",
+    "gstin": "27FHJCS4332E1ZU",
+    "directors": [
+      {
+        "name": "Vineeta Singh",
+        "din": "07112233",
+        "status": "Approved"
+      },
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      },
+      {
+        "name": "Falguni Nayar",
+        "din": "00003633",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2015-10-08",
+    "paidUpCapital": 540000000
+  },
+  {
+    "id": "ent-046",
+    "name": "BlueStone Jewellery and Lifestyle Private Limited",
+    "cin": "U36374KA2011PTC374274",
+    "pan": "IOUCB4405J",
+    "gstin": "29IOUCB4405J1Z1",
+    "directors": [
+      {
+        "name": "Priya Nair",
+        "din": "07341920",
+        "status": "Approved"
+      },
+      {
+        "name": "Siddharth Joshi",
+        "din": "07654321",
+        "status": "Approved"
+      },
+      {
+        "name": "Nikhil Kamath",
+        "din": "06477228",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2011-03-15",
+    "paidUpCapital": 870000000
+  },
+  {
+    "id": "ent-047",
+    "name": "Deccan Herald Media Private Limited",
+    "cin": "U36793KA1998PTC382193",
+    "pan": "LVFCD4478O",
+    "gstin": "29LVFCD4478O1Z8",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "1998-08-22",
+    "paidUpCapital": 650000000
+  },
+  {
+    "id": "ent-048",
+    "name": "Tata Consultancy Services Limited",
+    "cin": "L37212MH1995PLC390112",
+    "pan": "OCQCT4551T",
+    "gstin": "27OCQCT4551T1ZF",
+    "directors": [
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      },
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "1995-01-01",
+    "paidUpCapital": 3650000000
+  },
+  {
+    "id": "ent-049",
+    "name": "Infosys Edge Systems Limited",
+    "cin": "L37631KA2014PLC398031",
+    "pan": "RJBCI4624Y",
+    "gstin": "29RJBCI4624Y1ZM",
+    "directors": [
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      },
+      {
+        "name": "Nithin Kamath",
+        "din": "01573026",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2014-06-08",
+    "paidUpCapital": 2400000000
+  },
+  {
+    "id": "ent-050",
+    "name": "Wipro Digital Infrastructure LLP",
+    "cin": "WTP-7850",
+    "pan": "UQMFW4697D",
+    "gstin": "29UQMFW4697D1ZT",
+    "directors": [
+      {
+        "name": "Priya Nair",
+        "din": "07341920",
+        "status": "Approved"
+      },
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Karnataka",
+    "incorporationDate": "2019-11-15",
+    "paidUpCapital": 90000000
+  },
+  {
+    "id": "ent-051",
+    "name": "Bharat Forge Heavy Engineering Limited",
+    "cin": "L38469MH1991PLC413869",
+    "pan": "XXXCB4770I",
+    "gstin": "27XXXCB4770I1Z0",
+    "directors": [
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "1991-04-22",
+    "paidUpCapital": 1850000000
+  },
+  {
+    "id": "ent-052",
+    "name": "Sahyadri Agro Foods Private Limited",
+    "cin": "U38888MH2017PTC421788",
+    "pan": "AEICS4843N",
+    "gstin": "27AEICS4843N1Z7",
+    "directors": [
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2017-09-01",
+    "paidUpCapital": 45000000
+  },
+  {
+    "id": "ent-053",
+    "name": "Vindhya Solar Power Private Limited",
+    "cin": "U39307RJ2018PTC429707",
+    "pan": "DLTCV4916S",
+    "gstin": "08DLTCV4916S1ZE",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Rajasthan",
+    "incorporationDate": "2018-02-08",
+    "paidUpCapital": 310000000
+  },
+  {
+    "id": "ent-054",
+    "name": "Ganga CleanTech Water LLP",
+    "cin": "ENZ-8398",
+    "pan": "GSEFG4989X",
+    "gstin": "09GSEFG4989X1ZL",
+    "directors": [
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Uttar Pradesh",
+    "incorporationDate": "2020-07-15",
+    "paidUpCapital": 18000000
+  },
+  {
+    "id": "ent-055",
+    "name": "Hooghly Maritime Services Private Limited",
+    "cin": "U40145WB2009PTC445545",
+    "pan": "JZPCH5062C",
+    "gstin": "19JZPCH5062C1ZS",
+    "directors": [
+      {
+        "name": "Ananya Chatterjee",
+        "din": "08123456",
+        "status": "Approved"
+      },
+      {
+        "name": "Sanjay Bansal",
+        "din": "03445566",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "West Bengal",
+    "incorporationDate": "2009-12-22",
+    "paidUpCapital": 7500000
+  },
+  {
+    "id": "ent-056",
+    "name": "Bengaluru Quantum Labs Private Limited",
+    "cin": "U40564KA2022PTC453464",
+    "pan": "MGACB5135H",
+    "gstin": "29MGACB5135H1ZZ",
+    "directors": [
+      {
+        "name": "Harshil Mathur",
+        "din": "06897123",
+        "status": "Approved"
+      },
+      {
+        "name": "Tarun Mehta",
+        "din": "06392463",
+        "status": "Approved"
+      },
+      {
+        "name": "Swapnil Jain",
+        "din": "06392490",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2022-05-01",
+    "paidUpCapital": 140000000
+  },
+  {
+    "id": "ent-057",
+    "name": "Hyderabad BioPharma Innovations Limited",
+    "cin": "L40983TS2013PLC461383",
+    "pan": "PNLCH5208M",
+    "gstin": "36PNLCH5208M1Z6",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      },
+      {
+        "name": "Shashank Kumar",
+        "din": "06897145",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Telangana",
+    "incorporationDate": "2013-10-08",
+    "paidUpCapital": 1620000000
+  },
+  {
+    "id": "ent-058",
+    "name": "Chennai Auto Components Private Limited",
+    "cin": "U41402TN2007PTC469302",
+    "pan": "SUWCC5281R",
+    "gstin": "33SUWCC5281R1ZD",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2007-03-15",
+    "paidUpCapital": 520000000
+  },
+  {
+    "id": "ent-059",
+    "name": "Ahmedabad Textile Mills Limited",
+    "cin": "L41821GJ1989PLC477221",
+    "pan": "VBHCA5354W",
+    "gstin": "24VBHCA5354W1ZK",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Gaurav Gupta",
+        "din": "07229900",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Public Limited",
+    "state": "Gujarat",
+    "incorporationDate": "1989-08-22",
+    "paidUpCapital": 12000000
+  },
+  {
+    "id": "ent-060",
+    "name": "Surat Diamond Exports LLP",
+    "cin": "QRB-9220",
+    "pan": "YISFS5427B",
+    "gstin": "24YISFS5427B1ZR",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Gujarat",
+    "incorporationDate": "2016-01-01",
+    "paidUpCapital": 250000000
+  },
+  {
+    "id": "ent-061",
+    "name": "Jaipur Heritage Crafts One Person Company",
+    "cin": "U42659RJ2021OPC493059",
+    "pan": "BPDCJ5500G",
+    "gstin": "08BPDCJ5500G1ZY",
+    "directors": [
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "One Person Company",
+    "state": "Rajasthan",
+    "incorporationDate": "2021-06-08",
+    "paidUpCapital": 800000
+  },
+  {
+    "id": "ent-062",
+    "name": "Noida Semiconductor Design Private Limited",
+    "cin": "U43078UP2023PTC500978",
+    "pan": "EWOCN5573L",
+    "gstin": "09EWOCN5573L1Z5",
+    "directors": [
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Peyush Bansal",
+        "din": "01884276",
+        "status": "Approved"
+      },
+      {
+        "name": "Harshil Mathur",
+        "din": "06897123",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Uttar Pradesh",
+    "incorporationDate": "2023-11-15",
+    "paidUpCapital": 195000000
+  },
+  {
+    "id": "ent-063",
+    "name": "Gurugram FinCap Advisors LLP",
+    "cin": "WGC-9631",
+    "pan": "HDZFG5646Q",
+    "gstin": "06HDZFG5646Q1ZC",
+    "directors": [
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Ritesh Agarwal",
+        "din": "05192249",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Haryana",
+    "incorporationDate": "2019-04-22",
+    "paidUpCapital": 65000000
+  },
+  {
+    "id": "ent-064",
+    "name": "Indraprastha Urban Mobility Private Limited",
+    "cin": "U43916DL2018PTC516816",
+    "pan": "KKKCI5719V",
+    "gstin": "07KKKCI5719V1ZJ",
+    "directors": [
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      },
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Peyush Bansal",
+        "din": "01884276",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Delhi",
+    "incorporationDate": "2018-09-01",
+    "paidUpCapital": 110000000
+  },
+  {
+    "id": "ent-065",
+    "name": "Kaveri Precision Tools Private Limited",
+    "cin": "U44335TN2012PTC524735",
+    "pan": "NRVCK5792A",
+    "gstin": "33NRVCK5792A1ZQ",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Pradeep Tiwari",
+        "din": "04556677",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2012-02-08",
+    "paidUpCapital": 3500000
+  },
+  {
+    "id": "ent-066",
+    "name": "Godavari Cold Chain Logistics LLP",
+    "cin": "CVD-1042",
+    "pan": "QYGFG5865F",
+    "gstin": "36QYGFG5865F1ZX",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Shashank Kumar",
+        "din": "06897145",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Telangana",
+    "incorporationDate": "2020-07-15",
+    "paidUpCapital": 42000000
+  },
+  {
+    "id": "ent-067",
+    "name": "Narmada Cement and Infra Limited",
+    "cin": "L45173GJ2002PLC540573",
+    "pan": "TFRCN5938K",
+    "gstin": "24TFRCN5938K1Z4",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      },
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Gujarat",
+    "incorporationDate": "2002-12-22",
+    "paidUpCapital": 2250000000
+  },
+  {
+    "id": "ent-068",
+    "name": "Malabar Spice Traders Private Limited",
+    "cin": "U45592TN2015PTC548492",
+    "pan": "WMCCM6011P",
+    "gstin": "33WMCCM6011P1ZB",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2015-05-01",
+    "paidUpCapital": 28000000
+  },
+  {
+    "id": "ent-069",
+    "name": "Konkan Coastal Shipping LLP",
+    "cin": "IKE-1453",
+    "pan": "ZTNFK6084U",
+    "gstin": "27ZTNFK6084U1ZI",
+    "directors": [
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Aloknath Mishra",
+        "din": "05667788",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "LLP",
+    "state": "Maharashtra",
+    "incorporationDate": "2017-10-08",
+    "paidUpCapital": 6000000
+  },
+  {
+    "id": "ent-070",
+    "name": "Aravalli Minerals and Mining Limited",
+    "cin": "L46430RJ2006PLC564330",
+    "pan": "CAYCA6157Z",
+    "gstin": "08CAYCA6157Z1ZP",
+    "directors": [
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Rajasthan",
+    "incorporationDate": "2006-03-15",
+    "paidUpCapital": 940000000
+  },
+  {
+    "id": "ent-071",
+    "name": "Sundarbans Eco Tourism One Person Company",
+    "cin": "U46849WB2022OPC572249",
+    "pan": "FHJCS6230E",
+    "gstin": "19FHJCS6230E1ZW",
+    "directors": [
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "One Person Company",
+    "state": "West Bengal",
+    "incorporationDate": "2022-08-22",
+    "paidUpCapital": 500000
+  },
+  {
+    "id": "ent-072",
+    "name": "Yamuna Expressway Infra Private Limited",
+    "cin": "U47268UP2011PTC580168",
+    "pan": "IOUCY6303J",
+    "gstin": "09IOUCY6303J1Z3",
+    "directors": [
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Ritesh Agarwal",
+        "din": "05192249",
+        "status": "Approved"
+      },
+      {
+        "name": "Peyush Bansal",
+        "din": "01884276",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Uttar Pradesh",
+    "incorporationDate": "2011-01-01",
+    "paidUpCapital": 1350000000
+  },
+  {
+    "id": "ent-073",
+    "name": "Sabarmati Green Hydrogen Limited",
+    "cin": "L47687GJ2023PLC588087",
+    "pan": "LVFCS6376O",
+    "gstin": "24LVFCS6376O1ZA",
+    "directors": [
+      {
+        "name": "Akash Ambani",
+        "din": "06984194",
+        "status": "Approved"
+      },
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Gujarat",
+    "incorporationDate": "2023-06-08",
+    "paidUpCapital": 4100000000
+  },
+  {
+    "id": "ent-074",
+    "name": "Palar Leather Exports Private Limited",
+    "cin": "U48106TN2010PTC596006",
+    "pan": "OCQCP6449T",
+    "gstin": "33OCQCP6449T1ZH",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Gaurav Gupta",
+        "din": "07229900",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2010-11-15",
+    "paidUpCapital": 4500000
+  },
+  {
+    "id": "ent-075",
+    "name": "Krishna Dairy Products LLP",
+    "cin": "UOG-2275",
+    "pan": "RJBFK6522Y",
+    "gstin": "36RJBFK6522Y1ZO",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Telangana",
+    "incorporationDate": "2018-04-22",
+    "paidUpCapital": 33000000
+  },
+  {
+    "id": "ent-076",
+    "name": "Satpura Forest Produce Private Limited",
+    "cin": "U48944MH2019PTC611844",
+    "pan": "UQMCS6595D",
+    "gstin": "27UQMCS6595D1ZV",
+    "directors": [
+      {
+        "name": "Kavita Deshmukh",
+        "din": "06781234",
+        "status": "Approved"
+      },
+      {
+        "name": "Falguni Nayar",
+        "din": "00003633",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2019-09-01",
+    "paidUpCapital": 19000000
+  },
+  {
+    "id": "ent-077",
+    "name": "Himalayan Spring Beverages Private Limited",
+    "cin": "U49363HR2016PTC619763",
+    "pan": "XXXCH6668I",
+    "gstin": "06XXXCH6668I1Z2",
+    "directors": [
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Ghazal Alagh",
+        "din": "07608292",
+        "status": "Approved"
+      },
+      {
+        "name": "Varun Alagh",
+        "din": "07597289",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Haryana",
+    "incorporationDate": "2016-02-08",
+    "paidUpCapital": 78000000
+  },
+  {
+    "id": "ent-078",
+    "name": "Bramhaputra Tea Estates Limited",
+    "cin": "L49782WB1994PLC627682",
+    "pan": "AEICB6741N",
+    "gstin": "19AEICB6741N1Z9",
+    "directors": [
+      {
+        "name": "Ananya Chatterjee",
+        "din": "08123456",
+        "status": "Approved"
+      },
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "West Bengal",
+    "incorporationDate": "1994-07-15",
+    "paidUpCapital": 760000000
+  },
+  {
+    "id": "ent-079",
+    "name": "Marwar Handicrafts Exports LLP",
+    "cin": "CIQ-2823",
+    "pan": "DLTFM6814S",
+    "gstin": "08DLTFM6814S1ZG",
+    "directors": [
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Sanjay Bansal",
+        "din": "03445566",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "LLP",
+    "state": "Rajasthan",
+    "incorporationDate": "2015-12-22",
+    "paidUpCapital": 2000000
+  },
+  {
+    "id": "ent-080",
+    "name": "Cauvery Hydro Energy Private Limited",
+    "cin": "U50620KA2014PTC643520",
+    "pan": "GSECC6887X",
+    "gstin": "29GSECC6887X1ZN",
+    "directors": [
+      {
+        "name": "Priya Nair",
+        "din": "07341920",
+        "status": "Approved"
+      },
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Tarun Mehta",
+        "din": "06392463",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Karnataka",
+    "incorporationDate": "2014-05-01",
+    "paidUpCapital": 490000000
+  },
+  {
+    "id": "ent-081",
+    "name": "Delhi NCR Data Centers Limited",
+    "cin": "L51039DL2020PLC651439",
+    "pan": "JZPCD6960C",
+    "gstin": "07JZPCD6960C1ZU",
+    "directors": [
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      },
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Peyush Bansal",
+        "din": "01884276",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Delhi",
+    "incorporationDate": "2020-10-08",
+    "paidUpCapital": 5200000000
+  },
+  {
+    "id": "ent-082",
+    "name": "Pune Robotics and Vision Private Limited",
+    "cin": "U51458MH2021PTC659358",
+    "pan": "MGACP7033H",
+    "gstin": "27MGACP7033H1Z1",
+    "directors": [
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Siddharth Joshi",
+        "din": "07654321",
+        "status": "Approved"
+      },
+      {
+        "name": "Tarun Mehta",
+        "din": "06392463",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2021-03-15",
+    "paidUpCapital": 82000000
+  },
+  {
+    "id": "ent-083",
+    "name": "Kanpur Industrial Fasteners Private Limited",
+    "cin": "U51877UP2008PTC667277",
+    "pan": "PNLCK7106M",
+    "gstin": "09PNLCK7106M1Z8",
+    "directors": [
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Pradeep Tiwari",
+        "din": "04556677",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "Uttar Pradesh",
+    "incorporationDate": "2008-08-22",
+    "paidUpCapital": 6500000
+  },
+  {
+    "id": "ent-084",
+    "name": "Vadodara Petrochemicals Limited",
+    "cin": "L52296GJ2001PLC675196",
+    "pan": "SUWCV7179R",
+    "gstin": "24SUWCV7179R1ZF",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      },
+      {
+        "name": "Mukesh Ambani",
+        "din": "00001695",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Gujarat",
+    "incorporationDate": "2001-01-01",
+    "paidUpCapital": 3800000000
+  },
+  {
+    "id": "ent-085",
+    "name": "Coimbatore Textile Machinery Private Limited",
+    "cin": "U52715TN2004PTC683115",
+    "pan": "VBHCC7252W",
+    "gstin": "33VBHCC7252W1ZM",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2004-06-08",
+    "paidUpCapital": 340000000
+  },
+  {
+    "id": "ent-086",
+    "name": "Secunderabad Defence Electronics Limited",
+    "cin": "L53134TS2015PLC691034",
+    "pan": "YISCS7325B",
+    "gstin": "36YISCS7325B1ZT",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Harshil Mathur",
+        "din": "06897123",
+        "status": "Approved"
+      },
+      {
+        "name": "Shashank Kumar",
+        "din": "06897145",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Telangana",
+    "incorporationDate": "2015-11-15",
+    "paidUpCapital": 1580000000
+  },
+  {
+    "id": "ent-087",
+    "name": "Faridabad Auto Forgings Private Limited",
+    "cin": "U53553HR2012PTC698953",
+    "pan": "BPDCF7398G",
+    "gstin": "06BPDCF7398G1Z0",
+    "directors": [
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Aloknath Mishra",
+        "din": "05667788",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "Haryana",
+    "incorporationDate": "2012-04-22",
+    "paidUpCapital": 9000000
+  },
+  {
+    "id": "ent-088",
+    "name": "Salt Lake IT Consultancy LLP",
+    "cin": "UBT-4056",
+    "pan": "EWOFS7471L",
+    "gstin": "19EWOFS7471L1Z7",
+    "directors": [
+      {
+        "name": "Ananya Chatterjee",
+        "din": "08123456",
+        "status": "Approved"
+      },
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "West Bengal",
+    "incorporationDate": "2019-09-01",
+    "paidUpCapital": 22000000
+  },
+  {
+    "id": "ent-089",
+    "name": "Udaipur Marble and Stone Exports Private Limited",
+    "cin": "U54391RJ2013PTC714791",
+    "pan": "HDZCU7544Q",
+    "gstin": "08HDZCU7544Q1ZE",
+    "directors": [
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      },
+      {
+        "name": "Ritesh Agarwal",
+        "din": "05192249",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Rajasthan",
+    "incorporationDate": "2013-02-08",
+    "paidUpCapital": 145000000
+  },
+  {
+    "id": "ent-090",
+    "name": "Thane Urban Housing Finance Limited",
+    "cin": "L54810MH2007PLC722710",
+    "pan": "KKKCT7617V",
+    "gstin": "27KKKCT7617V1ZL",
+    "directors": [
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Deepak Parekh",
+        "din": "00009078",
+        "status": "Approved"
+      },
+      {
+        "name": "Falguni Nayar",
+        "din": "00003633",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2007-07-15",
+    "paidUpCapital": 2900000000
+  },
+  {
+    "id": "ent-091",
+    "name": "Mysuru Silk Weavers LLP",
+    "cin": "AQU-4467",
+    "pan": "NRVFM7690A",
+    "gstin": "29NRVFM7690A1ZS",
+    "directors": [
+      {
+        "name": "Meera Krishnan",
+        "din": "06543210",
+        "status": "Approved"
+      },
+      {
+        "name": "Siddharth Joshi",
+        "din": "07654321",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Karnataka",
+    "incorporationDate": "2018-12-22",
+    "paidUpCapital": 14000000
+  },
+  {
+    "id": "ent-092",
+    "name": "Lucknow Heritage Hospitality Private Limited",
+    "cin": "U55648UP2017PTC738548",
+    "pan": "QYGCL7763F",
+    "gstin": "09QYGCL7763F1ZZ",
+    "directors": [
+      {
+        "name": "Pooja Verma",
+        "din": "07418529",
+        "status": "Approved"
+      },
+      {
+        "name": "Gaurav Gupta",
+        "din": "07229900",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "Uttar Pradesh",
+    "incorporationDate": "2017-05-01",
+    "paidUpCapital": 5500000
+  },
+  {
+    "id": "ent-093",
+    "name": "Dwarka Healthcare Diagnostics One Person Company",
+    "cin": "U56067DL2023OPC746467",
+    "pan": "TFRCD7836K",
+    "gstin": "07TFRCD7836K1Z6",
+    "directors": [
+      {
+        "name": "Rohan Malhotra",
+        "din": "07912345",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "One Person Company",
+    "state": "Delhi",
+    "incorporationDate": "2023-10-08",
+    "paidUpCapital": 1200000
+  },
+  {
+    "id": "ent-094",
+    "name": "Gandhinagar FinTech Sandbox Private Limited",
+    "cin": "U56486GJ2022PTC754386",
+    "pan": "WMCCG7909P",
+    "gstin": "24WMCCG7909P1ZD",
+    "directors": [
+      {
+        "name": "Arjun Mehta",
+        "din": "05239814",
+        "status": "Approved"
+      },
+      {
+        "name": "Nikhil Kamath",
+        "din": "06477228",
+        "status": "Approved"
+      },
+      {
+        "name": "Nithin Kamath",
+        "din": "01573026",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Gujarat",
+    "incorporationDate": "2022-03-15",
+    "paidUpCapital": 165000000
+  },
+  {
+    "id": "ent-095",
+    "name": "Madurai Agro Processing LLP",
+    "cin": "IKE-5015",
+    "pan": "ZTNFM7982U",
+    "gstin": "33ZTNFM7982U1ZK",
+    "directors": [
+      {
+        "name": "Suresh Iyer",
+        "din": "01928374",
+        "status": "Approved"
+      },
+      {
+        "name": "Divya Subramanian",
+        "din": "08369258",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "LLP",
+    "state": "Tamil Nadu",
+    "incorporationDate": "2020-08-22",
+    "paidUpCapital": 19000000
+  },
+  {
+    "id": "ent-096",
+    "name": "Warangal Seed Genetics Private Limited",
+    "cin": "U57324TS2016PTC770224",
+    "pan": "CAYCW8055Z",
+    "gstin": "36CAYCW8055Z1ZR",
+    "directors": [
+      {
+        "name": "Vikramaditya Rao",
+        "din": "01894523",
+        "status": "Approved"
+      },
+      {
+        "name": "Shashank Kumar",
+        "din": "06897145",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Telangana",
+    "incorporationDate": "2016-01-01",
+    "paidUpCapital": 62000000
+  },
+  {
+    "id": "ent-097",
+    "name": "Panipat Technical Textiles Private Limited",
+    "cin": "U57743HR2011PTC778143",
+    "pan": "FHJCP8128E",
+    "gstin": "06FHJCP8128E1ZY",
+    "directors": [
+      {
+        "name": "Karanveer Singh",
+        "din": "09123450",
+        "status": "Approved"
+      },
+      {
+        "name": "Sanjay Bansal",
+        "din": "03445566",
+        "status": "Disqualified"
+      }
+    ],
+    "status": "Strike Off",
+    "type": "Private Limited",
+    "state": "Haryana",
+    "incorporationDate": "2011-06-08",
+    "paidUpCapital": 7000000
+  },
+  {
+    "id": "ent-098",
+    "name": "Durgapur Steel Fabrication Limited",
+    "cin": "L58162WB2003PLC786062",
+    "pan": "IOUCD8201J",
+    "gstin": "19IOUCD8201J1Z5",
+    "directors": [
+      {
+        "name": "Ananya Chatterjee",
+        "din": "08123456",
+        "status": "Approved"
+      },
+      {
+        "name": "Amitabh Sengupta",
+        "din": "02581473",
+        "status": "Approved"
+      },
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Public Limited",
+    "state": "West Bengal",
+    "incorporationDate": "2003-11-15",
+    "paidUpCapital": 1120000000
+  },
+  {
+    "id": "ent-099",
+    "name": "Jodhpur Solar Parks One Person Company",
+    "cin": "U58581RJ2021OPC793981",
+    "pan": "LVFCJ8274O",
+    "gstin": "08LVFCJ8274O1ZC",
+    "directors": [
+      {
+        "name": "Neha Kapoor",
+        "din": "08765432",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "One Person Company",
+    "state": "Rajasthan",
+    "incorporationDate": "2021-04-22",
+    "paidUpCapital": 2000000
+  },
+  {
+    "id": "ent-100",
+    "name": "Navi Mumbai Cloud Infrastructure Private Limited",
+    "cin": "U59000MH2020PTC801900",
+    "pan": "OCQCN8347T",
+    "gstin": "27OCQCN8347T1ZJ",
+    "directors": [
+      {
+        "name": "Rajesh Sharma",
+        "din": "02145890",
+        "status": "Approved"
+      },
+      {
+        "name": "Sneha Kulkarni",
+        "din": "08451209",
+        "status": "Approved"
+      },
+      {
+        "name": "Harshil Mathur",
+        "din": "06897123",
+        "status": "Approved"
+      }
+    ],
+    "status": "Active",
+    "type": "Private Limited",
+    "state": "Maharashtra",
+    "incorporationDate": "2020-09-01",
+    "paidUpCapital": 780000000
+  }
+]
