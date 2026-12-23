@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { hasRowDifference } from '../../context/CompareContext'
 import { getCompaniesByDirectorDin, getCompanyById } from '../data'
 import {
   filterAndSortCompanies,
@@ -72,5 +73,16 @@ describe('Detail page data lookups', () => {
     const { director, companies } = getCompaniesByDirectorDin('03287473')
     expect(director?.name).toBe('Bhavish Aggarwal')
     expect(companies.length).toBeGreaterThanOrEqual(2)
+  })
+})
+
+describe('Compare diff helper', () => {
+  it('detects differing values when >= 2 companies are compared', () => {
+    expect(hasRowDifference(['Active'])).toBe(false)
+    expect(hasRowDifference(['Active', 'Active'])).toBe(false)
+    expect(hasRowDifference(['Active', 'Strike Off'])).toBe(true)
+    expect(hasRowDifference(['Maharashtra', 'Maharashtra', 'Karnataka'])).toBe(
+      true,
+    )
   })
 })
