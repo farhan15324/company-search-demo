@@ -45,33 +45,3 @@ npm run dev
 3. **URL search params as single source of truth**: Storing filters, sort, tab, and page in `useSearchParams` makes browser Refresh and Back/Forward work reliably without duplicating state.
 4. **Shared `SearchBox` with `dropdownInline`**: Reuses the exact same debounce, ranking, and keyboard logic inside the full-screen mobile dialog without duplicating components.
 
-## What I Left Out
-
-- **Live backend / MCA API**: All data is local sample JSON behind an async delay function.
-- **Authentication / saved watchlists**: No login or server-side user accounts.
-- **Automated live-browser E2E suite**: Automated Chrome DevTools verification could not connect in the build environment (`ECONNREFUSED ::1:9222`), so UI/mobile flows were verified via Vitest unit tests (`21/21` passing) and manual browser testing.
-
-## Deploying to Vercel
-
-`vercel.json` is already configured with an SPA rewrite so refreshing `/search` or `/company/:id` works:
-
-```json
-{
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
-}
-```
-
-### Option A: Vercel CLI
-```bash
-npm i -g vercel
-vercel
-vercel --prod
-```
-
-### Option B: GitHub + Vercel Dashboard
-1. Push this repository to GitHub.
-2. Go to [vercel.com/new](https://vercel.com/new) and import the repository.
-3. Keep the detected **Vite** preset (`Build Command: npm run build`, `Output Directory: dist`).
-4. Click **Deploy**.
