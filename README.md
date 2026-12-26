@@ -22,7 +22,7 @@ npm run dev
 - **100-entry sample dataset** ([scripts/generate-data.mjs](scripts/generate-data.mjs) → [src/data/companies.json](src/data/companies.json)):
   - Mix of Companies (`Private Limited`, `Public Limited`, `One Person Company`) and `LLP`s.
   - Fictional but format-valid 21-char CINs (state ROC code and year match `state` and `incorporationDate`), `AAA-1234` LLPINs, 10-char PANs, 15-char GSTINs (state GST code + PAN), and 8-digit DINs.
-  - 37 names matching `"reli"` for pagination, shared directors across multiple boards, and `Reliance Industries Limited`, `ANI Technologies Private Limited`, and `Bhavish Aggarwal` (`Active` / `Approved`).
+  - 31 names matching `"reli"` for pagination, shared directors across multiple boards, and `Reliance Industries Limited`, `ANI Technologies Private Limited`, and `Bhavish Aggarwal` (`Active` / `Approved`).
 - **Async search & ranking** ([src/lib/search.ts](src/lib/search.ts)):
   - 300–500 ms simulated network delay, 200 ms input debounce, extra-space normalization, and 2-character minimum.
   - Partial name ranking: **prefix (1) → word-start (2) → anywhere (3)**.
